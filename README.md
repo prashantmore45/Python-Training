@@ -6,7 +6,7 @@ This repository contains the programs, exercises, and projects completed during 
 
 | Detail | Information |
 | --- | --- |
-| Institute | Sinhgad Institute of Lonavala |
+| Institute | Sinhgad Institute of Technology, Lonavala |
 | Training | Python Programming |
 | Duration | 7 days |
 | Dates | 2 September 2026 to 8 September 2026 |
